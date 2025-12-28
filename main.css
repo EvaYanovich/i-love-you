@@ -1,0 +1,82 @@
+@font-face {
+    font-family: 'Adelia';
+    src: url(./assets/ADELIA.otf);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: rgb(181, 136, 149);
+    font-family: 'Adelia';
+}
+
+h1{
+    text-align: center;
+    font-size: 500%;
+}
+
+.yep{
+    display: flex;
+    flex-wrap: wrap;
+    width: 400px;
+    margin: auto;
+    gap: 20px;
+}
+
+.vidget-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 10%;
+}
+
+.vidget {
+    display: flex;
+    justify-content: center;
+    width: calc(50% - 10px);
+    height: auto;
+
+}
+
+img{
+    display: flex;
+    flex-wrap: wrap;
+    width: 400px;
+    margin: auto;
+    
+}
+
+.png{
+    align-self: center;
+    width: 100%;
+    max-width: 300px;
+}
+
+
+.countdown {
+    margin-top: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.countdown-item {
+    text-align: center;
+    margin: 0 10px;
+}
+ 
+.countdown-number {
+    font-size: 48px;
+    font-weight: bold;
+}
+ 
+.countdown-label {
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+audio::-webkit-media-controls-panel {
+    background-color: rgb(181, 136, 149);
+}
